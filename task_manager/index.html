@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./js/app.js" defer></script>
+  </head>
+  <body>
+    <div>
+      <h1>Task Manager</h1>
+      <h2>Organize your works</h2>
+    </div>
+    <div id="addTask">
+      <h2>Add new Task</h2>
+      <form name="taskform">
+        <label for="tasktitle">Task Title</label>
+        <br />
+        <input
+          type="text"
+          id="tasktitle"
+          name="tasktitle"
+          placeholder="Enter task title"
+        />
+        <br /><br />
+        <label for="description">Description</label>
+        <br />
+        <input
+          type="text"
+          id="description"
+          name="description"
+          placeholder="Enter task description"
+        />
+        <br /><br />
+        <input type="submit" id="sub" value="Add Task" />
+      </form>
+    </div>
+
+    <div id="task-list">
+      <h2>Tasks</h2>
+      <div id="task-list-container">
+        <ul id="task-lists"></ul>
+      </div>
+    </div>
+    <div id="completedtask-list">
+      <h2>Completed Tasks</h2>
+      <div id="completedtask-list-container">
+        <ul id="completedtask-lists"></ul>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+#addTask {
+  border: 1px solid red;
+  padding: 10px;
+}
+
+#task-list {
+  margin-top: 10px;
+  border: 1px solid green;
+  padding: 10px;
+}
+#task-list-container {
+  border: 1px solid grey;
+  padding: 5px;
+}
+
+#completedtask-list {
+  margin-top: 10px;
+  border: 1px solid green;
+  padding: 10px;
+}
+
+#completedtask-list-container {
+  border: 1px solid grey;
+  padding: 5px;
+}
+.deletebtn {
+  background: red;
+}
+
+.completedbtn {
+  background-color: chartreuse;
+}
+
+.completebtn {
+  background-color: darkorange;
+}
